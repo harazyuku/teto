@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: radial-gradient(circle at center, #0b0f14, #05070a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: monospace;
+  color: #00f5ff;
+}
+
+.wrap {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+/* ゲーム画面 */
+canvas {
+  background: linear-gradient(180deg, #05070a, #0b0f14);
+  border: 1px solid rgba(0, 245, 255, 0.25);
+  box-shadow:
+    0 0 10px rgba(0, 245, 255, 0.2),
+    0 0 40px rgba(0, 245, 255, 0.05);
+  border-radius: 6px;
+}
+
+/* サイドパネル */
+.panel {
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* セクションボックス */
+.box {
+  padding: 12px;
+  border: 1px solid rgba(0, 245, 255, 0.15);
+  background: rgba(255, 255, 255, 0.02);
+  backdrop-filter: blur(6px);
+  border-radius: 6px;
+  box-shadow: 0 0 10px rgba(0, 245, 255, 0.05);
+}
+
+/* タイトル */
+.title {
+  font-size: 12px;
+  letter-spacing: 2px;
+  opacity: 0.7;
+  margin-bottom: 8px;
+  color: #7dd3fc;
+}
+
+/* 数値 */
+#score {
+  font-size: 22px;
+  color: #00f5ff;
+}
+
+/* コントロール表示 */
+.box div {
+  font-size: 12px;
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+/* ホバーちょい演出 */
+.box:hover {
+  border-color: rgba(0, 245, 255, 0.4);
+  box-shadow: 0 0 15px rgba(0, 245, 255, 0.15);
+  transform: translateY(-1px);
+  transition: 0.2s;
+}

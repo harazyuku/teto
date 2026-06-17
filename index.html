@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tetris</title>
+  <style>
+    body {
+      margin: 0;
+      background: #0b0f14;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: monospace;
+      color: #00f5ff;
+    }
+
+    .wrap {
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    canvas {
+      background: #05070a;
+      border: 1px solid #1f2937;
+      box-shadow: 0 0 20px rgba(0,245,255,0.2);
+    }
+
+    .panel {
+      width: 160px;
+    }
+
+    .title {
+      font-size: 14px;
+      margin-bottom: 10px;
+      opacity: 0.8;
+    }
+
+    .box {
+      border: 1px solid #1f2937;
+      padding: 10px;
+      margin-bottom: 10px;
+      background: rgba(255,255,255,0.02);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <canvas id="tetris" width="240" height="400"></canvas>
+
+    <div class="panel">
+      <div class="box">
+        <div class="title">SCORE</div>
+        <div id="score">0</div>
+      </div>
+
+      <div class="box">
+        <div class="title">NEXT</div>
+        <div>coming soon</div>
+      </div>
+
+      <div class="box">
+        <div class="title">CONTROLS</div>
+        <div>← → move</div>
+        <div>↓ drop</div>
+        <div>↑ rotate</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
